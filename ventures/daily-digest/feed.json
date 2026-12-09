@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T19:22:34.105Z",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:10:15.448Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
@@ -9,8 +9,8 @@
   "items_curated": 20,
   "items": [
     {
-      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-      "summary": "The group took no position on the controversial subject of whether vulnerable coins — such as those thought to belong to Satoshi — should be frozen or burned.",
+      "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+      "summary": "Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year.",
       "type": "news",
       "severity": "high",
       "tags": [
@@ -19,8 +19,50 @@
       "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+      "summary": "The network is planning security upgrades in 2027 as blockchain developers race to protect digital assets from emerging threats.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Solana",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/09/solana-aims-to-get-ahead-of-quantum-threats-with-mastercard-stripe-coinbase-on-board",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Zcash's quantum-safe signatures go live on testnet after 99.95% vote in favor",
+      "summary": "Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of participating coins backing faster adoption.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Bitcoin’s race to post-quantum and post-AI: Will it upgrade in time?",
+      "summary": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-09"
     },
     {
       "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms ",
@@ -37,50 +79,36 @@
       "date": "2026-12-08"
     },
     {
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 2040000000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-      "summary": "Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
-      "summary": "Yields have settled near the Fed's rate and restaking has shrunk by more than half since September, but curated vaults now sit behind the earn products at Coinbase, Robinhood and Uniswap.",
+      "title": "Polymarket's $1 billion raise stalls as Kalshi widens lead and regulatory risks mount",
+      "summary": "Kalshi hit $124.6 billion in November volume, nearly six times Polymarket's $21.9 billion,after securing funding at a $40 billion valuation in October.",
       "type": "news",
       "severity": "medium",
       "tags": [
         "defi"
       ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
+      "chain": "",
+      "loss_usd": 1000000000,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
+      "date": "2026-12-09"
     },
     {
-      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
-      "summary": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security.",
+      "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook ",
+      "summary": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 48400,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "summary": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
       "type": "news",
       "severity": "medium",
       "tags": [
@@ -88,65 +116,23 @@
       ],
       "chain": "",
       "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
-      "date": "2026-12-08"
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-09"
     },
     {
-      "title": "While bitcoin races to address quantum risk , only 8% of European banks have a plan in motion",
-      "summary": "The European Banking Authority found that half of surveyed banks are still at the planning concept stage or have no roadmap.",
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "summary": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
       "type": "news",
       "severity": "medium",
       "tags": [
         "defi"
       ],
       "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-      "summary": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers. Users withdrew about $48 million after the warning, but roughly $422 million remained in the privacy tool.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 400000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 44000000,
+      "loss_usd": 1000000000,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-07"
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-09"
     },
     {
       "title": "Earning Trust in the New Era of Cyberthreats",
@@ -163,36 +149,64 @@
       "date": "2026-12-07"
     },
     {
-      "title": "A patching playbook built from 500+ merged fixes",
-      "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbo",
-      "type": "analysis",
+      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+      "summary": "Bitcoin slipped back below $50,000 and U.S. stocks declined in the minutes following the decision.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 50000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Crypto exchanges want to replace your bank. They’re building competing ‘super apps’ in 2027",
+      "summary": "Crypto exchanges are betting on super apps to attract millions of new users in 2027, but executives disagree on what will convince people to make the switch from banks they already trust.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/09/crypto-exchanges-want-to-replace-your-bank-they-re-building-competing-super-apps-in-2027",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "summary": "Wall Street's push toward nonstop trading, corporate cash management and AI payments could drive stablecoin use in 2027, executives of Circle, BlackRock, Google Cloud, B2C2 and JPMorgan Asset Management say.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
+      "summary": "Crypto activists on X parodied CEO Matthew Prince's Dec. 3 cryptography warning, sparking concerns the internet company had suffered a security breach.",
+      "type": "news",
       "severity": "critical",
       "tags": [
-        "audit"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "Trail of Bits",
-      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
-      "summary": "The Department of Labor has finalized a rule extending people's ability to put additional types of assets into their federal retirement accounts.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
         "defi"
       ],
-      "chain": "Optimism",
+      "chain": "",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/business/2026/12/09/how-parody-of-cloudflare-s-ceo-s-tweets-spiraled-into-speculation-of-a-security-breach",
+      "date": "2026-12-09"
     },
     {
-      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-      "summary": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization.",
+      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+      "summary": "OCC Chief Jonathan Gould said his agency and the Treasury Department will beat the January 18 statutory deadline in finishing the Bank Secrecy Act piece.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -201,12 +215,26 @@
       "chain": "",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls",
+      "date": "2026-12-09"
     },
     {
-      "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-      "summary": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year.",
+      "title": " Crypto Long & Short: Crypto had a head start on last week’s security scare",
+      "summary": "Reports that AI models had found a weakness in the cryptography securing Bitcoin and Ethereum helped send bitcoin from nearly $60,000 to just over $40,000 in five days. David Lawant of Anchorage Digital argues the coverage missed the industry’s head start on quantum-resistant sig",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 60000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+      "summary": "The necessary hardware does not exist today and the attack has not been demonstrated on a live Bitcoin key.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -215,12 +243,26 @@
       "chain": "",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+      "date": "2026-12-09"
     },
     {
-      "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-      "summary": "Congress is already gearing up for hearings and investigations in the new year. Crypto won't be spared.",
+      "title": "Live updates: Bitcoin slips to $50,000 after Fed hikes, points to further rate increases",
+      "summary": "As expected, the Fed raised its fed funds rate range by 25 basis points to 4.0%-4.25%.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 50000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
+      "summary": "Your day-ahead look for Dec. 9, 2026",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -229,64 +271,22 @@
       "chain": "",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/daybook-us/2026/12/09/the-economist-asks-if-bitcoin-is-dead-its-record-says-otherwise",
+      "date": "2026-12-09"
     },
     {
-      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "summary": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle's USDC token has been popular.",
+      "title": "Bitcoin institutions unlikely to lead quantum-related coin freeze, says privacy expert",
+      "summary": "Bitcoin veteran Nicholas Gregory believes institutions could blacklist quantum-stolen bitcoin through regulated financial infrastructure rather than pursue a protocol-level freeze.",
       "type": "news",
-      "severity": "low",
+      "severity": "critical",
       "tags": [
         "defi"
       ],
-      "chain": "Ethereum",
+      "chain": "",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-      "summary": "Austria’s financial regulator separately barred KuCoin from doing business in the EU. The exchange said it would challenge the decision in court.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-      "summary": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and developers are already debating whether the plan moves too far from Bitcoin's current security.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
-      "date": "2026-12-08"
-    },
-    {
-      "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-      "summary": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-      "date": "2026-12-08"
+      "url": "https://www.coindesk.com/markets/2026/12/09/bitcoin-institutions-unlikely-to-lead-quantum-related-coin-freeze-says-privacy-expert",
+      "date": "2026-12-09"
     }
   ],
   "errors": [
