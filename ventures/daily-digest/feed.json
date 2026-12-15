@@ -1,13 +1,27 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T22:40:47.655Z",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:18:23.737Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
   "sources_failed": 1,
-  "items_found": 71,
+  "items_found": 72,
   "items_curated": 20,
   "items": [
+    {
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-14"
+    },
     {
       "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
       "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
@@ -37,60 +51,46 @@
       "date": "2026-12-12"
     },
     {
-      "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
-      "summary": "Zcash's next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than 12 million ZEC in transparent addresses a new way to protect their coins.",
+      "title": "The bond market is trying to tell us something. Risk assets may not like it",
+      "summary": "Your day-ahead look for Dec. 14, 2026",
       "type": "news",
-      "severity": "high",
+      "severity": "medium",
       "tags": [
         "defi"
       ],
-      "chain": "Optimism",
+      "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "date": "2026-12-11"
+      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+      "date": "2026-12-14"
     },
     {
-      "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
-      "summary": "Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
       "type": "news",
-      "severity": "high",
+      "severity": "medium",
       "tags": [
         "defi"
       ],
       "chain": "",
       "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-11"
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-14"
     },
     {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
       "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-10"
-    },
-    {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-      "type": "news",
-      "severity": "high",
+      "severity": "medium",
       "tags": [
         "defi"
       ],
       "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-10"
+      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-13"
     },
     {
       "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
@@ -107,34 +107,6 @@
       "date": "2026-12-12"
     },
     {
-      "title": " Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-      "summary": "Perps are changing how markets work, and their adoption is accelerating.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-      "date": "2026-12-11"
-    },
-    {
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 47000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-11"
-    },
-    {
       "title": "$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning",
       "summary": "Summary More than $30 billion in bitcoin moved out of quantum-vulnerable addresses in about a week, across 610,000+ transactions. That… The post $30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning appeared first on Chainalysis.",
       "type": "analysis",
@@ -147,20 +119,6 @@
       "source": "Chainalysis",
       "url": "https://www.chainalysis.com/blog/quantum-vulnerable-bitcoin-addresses-december-2026/",
       "date": "2026-12-11"
-    },
-    {
-      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-      "summary": "As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-10"
     },
     {
       "title": "Earning Trust in the New Era of Cyberthreats",
@@ -177,8 +135,8 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in.",
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -186,27 +144,27 @@
       ],
       "chain": "",
       "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "date": "2026-12-13"
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15"
     },
     {
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments.",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "summary": "The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
-      "chain": "",
+      "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "date": "2026-12-13"
+      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "date": "2026-12-14"
     },
     {
-      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-      "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have an edge.",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "summary": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -215,26 +173,26 @@
       "chain": "Optimism",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "date": "2026-12-13"
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "date": "2026-12-14"
     },
     {
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them.",
+      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "summary": "A ruling from the Supreme Judicial Court agreed with a lower court that state authorities should be able to halt event contracts on sporting matters.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
       "chain": "Optimism",
-      "loss_usd": 30000000,
+      "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "date": "2026-12-13"
+      "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "date": "2026-12-14"
     },
     {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "title": "In the age of AI, cryptography cannot stand still",
+      "summary": "We should not panic about quantum computing, writes Star Xu, CEO and Founder of OKX. We should prepare.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -242,13 +200,13 @@
       ],
       "chain": "",
       "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-13"
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "date": "2026-12-14"
     },
     {
-      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
-      "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+      "summary": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -256,37 +214,79 @@
       ],
       "chain": "",
       "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-13"
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+      "date": "2026-12-14"
     },
     {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+      "summary": "Weak returns for recent listings could give well-funded buyers an edge as payment companies and crypto platforms compete for licenses, customers and technology.",
       "type": "news",
-      "severity": "critical",
+      "severity": "low",
       "tags": [
         "defi"
       ],
       "chain": "",
       "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-13"
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+      "date": "2026-12-14"
     },
     {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+      "summary": "The move halts BitMart's proposed restructuring plan following its July shutdown.",
       "type": "news",
-      "severity": "critical",
+      "severity": "low",
       "tags": [
         "defi"
       ],
-      "chain": "Solana",
-      "loss_usd": 9860000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-13"
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
+      "summary": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 10400000000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+      "summary": "Your look at what's coming in the week starting Dec. 14.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
+      "summary": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 46000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+      "date": "2026-12-14"
     }
   ],
   "errors": [
