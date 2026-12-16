@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T03:18:23.737Z",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T02:50:39.297Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
@@ -8,6 +8,20 @@
   "items_found": 72,
   "items_curated": 20,
   "items": [
+    {
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 2000000000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15"
+    },
     {
       "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
       "summary": "Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.”",
@@ -23,32 +37,88 @@
       "date": "2026-12-14"
     },
     {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "summary": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade.",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
       "type": "news",
-      "severity": "high",
+      "severity": "medium",
       "tags": [
         "defi"
       ],
       "chain": "Ethereum",
       "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "date": "2026-12-13"
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-16"
     },
     {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "summary": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "summary": "The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September 2025 peak.",
       "type": "news",
-      "severity": "high",
+      "severity": "medium",
       "tags": [
         "defi"
       ],
       "chain": "Optimism",
-      "loss_usd": 30000,
+      "loss_usd": 50000000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
+      "summary": "U.S. producer price data showed some improvement from October, but not enough to shake the Fed from its intention to continue tightening monetary policy.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-12"
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "summary": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "summary": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 45000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15"
     },
     {
       "title": "The bond market is trying to tell us something. Risk assets may not like it",
@@ -79,34 +149,6 @@
       "date": "2026-12-14"
     },
     {
-      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "summary": "Galaxy Digital's Alex Thorn highlighted the event, which occurred amid growing concerns over cryptographic security threats.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Solana",
-      "loss_usd": 1100000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "date": "2026-12-12"
-    },
-    {
       "title": "$30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning",
       "summary": "Summary More than $30 billion in bitcoin moved out of quantum-vulnerable addresses in about a week, across 610,000+ transactions. That… The post $30 Billion in Quantum-Vulnerable Bitcoin Moved to Safer Addresses Since AI Warning appeared first on Chainalysis.",
       "type": "analysis",
@@ -135,36 +177,22 @@
       "date": "2026-12-07"
     },
     {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "summary": "A coalition of 24 US states warns the CFTC’s rule could allow traditional sportsbooks to circumvent state gambling laws by shifting their offerings to prediction markets.",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "summary": "Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely ready to join the digital assets sector in nonstop activity.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
-      "chain": "",
+      "chain": "Optimism",
       "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
       "date": "2026-12-15"
     },
     {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "summary": "The states objected in federal court to the federal derivatives regulator's new framework for deciding whether event contracts are good for the public.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "summary": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it's telling issuers to apply quickly for waivers.",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "summary": "The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue blockchain-based shares within regulated ETFs.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -173,96 +201,12 @@
       "chain": "Optimism",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "date": "2026-12-14"
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "date": "2026-12-15"
     },
     {
-      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-      "summary": "A ruling from the Supreme Judicial Court agreed with a lower court that state authorities should be able to halt event contracts on sporting matters.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "summary": "We should not panic about quantum computing, writes Star Xu, CEO and Founder of OKX. We should prepare.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "summary": "Weak spot demand, a changing derivatives market and lingering quantum computing fears could slow bitcoin's recovery.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "summary": "Weak returns for recent listings could give well-funded buyers an edge as payment companies and crypto platforms compete for licenses, customers and technology.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-      "summary": "The move halts BitMart's proposed restructuring plan following its July shutdown.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-      "summary": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 10400000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-      "date": "2026-12-14"
-    },
-    {
-      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-      "summary": "Your look at what's coming in the week starting Dec. 14.",
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "summary": "In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter to the president's crypto business.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -271,22 +215,78 @@
       "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-      "date": "2026-12-14"
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "date": "2026-12-15"
     },
     {
-      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
-      "summary": "The bond market continued to rally even as the Fed showed no sign of backing down from its hawkishness.",
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "summary": "Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a trickle.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
       "chain": "",
-      "loss_usd": 46000,
+      "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-      "date": "2026-12-14"
+      "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "summary": "Fighting crime is important, but sacrificing the principles that make this country great is not the way to do it, writes CATO Institute’s Nicholas Anthony.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "summary": "Kraken’s parent Payward sold its Class B units in NCTK Sponsor for $8,333, stepping back from KRAKacquisition Corp (KRAQ).",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Solana",
+      "loss_usd": 345000000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "summary": "Your day-ahead look for Dec. 15, 2026",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Solana",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "summary": "Amazon and Meta secured longer payment terms as they develop alternatives to Nvidia’s chips and face pressure over rising AI spending.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "date": "2026-12-15"
     }
   ],
   "errors": [
