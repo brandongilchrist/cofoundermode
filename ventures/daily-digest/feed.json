@@ -1,13 +1,55 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T14:41:55.306Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T14:34:37.950Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
   "sources_failed": 1,
-  "items_found": 64,
+  "items_found": 63,
   "items_curated": 20,
   "items": [
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "summary": "Ripple expects quantum-resistant signatures to be ready for a validator vote by March 2027, with a full transition targeted for later that year.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "summary": "A proposed amendment would bring 15 new network settings under Cardano’s governance rules as developers prepare an upgrade aimed at increasing transaction capacity.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-24"
+    },
     {
       "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
@@ -21,34 +63,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-23"
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 48000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "date": "2026-12-22"
-    },
-    {
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "summary": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-22"
     },
     {
       "title": "What Is EIP-7702? Smarter Ethereum Wallets, Explained",
@@ -65,7 +79,35 @@
       "date": "2026-12-21"
     },
     {
-      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
+      "summary": "Bitcoin rose almost 5% over 24 hours to reach its highest level in two weeks after President Trump ruled out attacks on Iran in the immediate future.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 50000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 50000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Build a cryptographic inventory with Cryptogrep",
       "summary": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing Cryptogrep, a static analysis tool that finds and inventories cryptographic use across an entire codebase. It lets you identify use of 256-bi",
       "type": "analysis",
       "severity": "medium",
@@ -135,50 +177,36 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
-      "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "summary": "An attacker found a bug at the crypto exchange, and helped themselves to USDC and cbBTC. Customer funds were unaffected, the company said.",
       "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 11000000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-      "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
-      "type": "news",
-      "severity": "low",
+      "severity": "critical",
       "tags": [
         "defi"
       ],
       "chain": "",
-      "loss_usd": 60000,
+      "loss_usd": 80000000,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
-      "date": "2026-12-24"
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "date": "2026-12-25"
     },
     {
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "summary": "Three regulatory developments this month could make it easier for investors to trade, hold and move assets between traditional and blockchain-based markets.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
-      "chain": "",
+      "chain": "Optimism",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "date": "2026-12-24"
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "date": "2026-12-25"
     },
     {
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "summary": "Customers can buy bitcoin and ether with rubles through Sberbank’s Android app and website, with transfers to outside wallets planned for early 2027.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -187,22 +215,22 @@
       "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "date": "2026-12-24"
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "date": "2026-12-25"
     },
     {
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens.",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
+      "summary": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
-      "chain": "Solana",
-      "loss_usd": 102000000,
+      "chain": "",
+      "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "date": "2026-12-24"
+      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+      "date": "2026-12-25"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -216,77 +244,49 @@
       "loss_usd": 0,
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
+      "date": "2026-12-25"
     },
     {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
-    },
-    {
-      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-      "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
       "type": "news",
       "severity": "critical",
       "tags": [
         "defi"
       ],
-      "chain": "Ethereum",
-      "loss_usd": 3700000000,
+      "chain": "",
+      "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-24"
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 50000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 282000000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-25"
     }
   ],
   "errors": [
