@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T14:55:18.066Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:07:15.913Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
@@ -8,6 +8,34 @@
   "items_found": 62,
   "items_curated": 20,
   "items": [
+    {
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "summary": "Federal cyber officials flagged older encryption tools for immediate updates, including pairing-based cryptography, a method widely used across major blockchains, while cutting phase-out deadlines by years.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Ethereum",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
+      "type": "news",
+      "severity": "high",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+      "date": "2026-12-30"
+    },
     {
       "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
       "summary": "The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.",
@@ -21,34 +49,6 @@
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "date": "2026-12-30"
-    },
-    {
-      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-      "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
-      "type": "news",
-      "severity": "high",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 0,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-29"
     },
     {
       "title": "What Is EIP-7702? Smarter Ethereum Wallets, Explained",
@@ -65,32 +65,32 @@
       "date": "2026-12-21"
     },
     {
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
       "type": "news",
       "severity": "medium",
       "tags": [
         "defi"
       ],
-      "chain": "Optimism",
-      "loss_usd": 45000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-29"
-    },
-    {
-      "title": "Lido plans January governance vote for post-quantum staking transition",
-      "summary": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards.",
-      "type": "news",
-      "severity": "medium",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
+      "chain": "Ethereum",
       "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-29"
+      "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "summary": "Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-30"
     },
     {
       "title": "Build a cryptographic inventory with Cryptogrep",
@@ -149,22 +149,8 @@
       "date": "2026-12-07"
     },
     {
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether.",
-      "type": "news",
-      "severity": "critical",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 36000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details.",
+      "title": "Crypto's center of gravity moves to New York",
+      "summary": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -173,106 +159,22 @@
       "chain": "Optimism",
       "loss_usd": 0,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
-      "date": "2026-12-30"
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "date": "2026-12-31"
     },
     {
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "summary": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market.",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
       "chain": "",
-      "loss_usd": 11300000000,
+      "loss_usd": 51000,
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "summary": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "summary": "A contributor has asked the XRP Ledger Foundation's board to review a core validator over his ties to xrp.cafe and First Ledger.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-      "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 5000000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
-      "summary": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-      "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Ethereum",
-      "loss_usd": 1000000000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-      "date": "2026-12-30"
-    },
-    {
-      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-      "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-      "date": "2026-12-30"
+      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+      "date": "2026-12-31"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -286,6 +188,104 @@
       "loss_usd": 0,
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "summary": "Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks.",
+      "type": "news",
+      "severity": "critical",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "summary": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 7340000000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+      "type": "news",
+      "severity": "critical",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Solana",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 350000000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "summary": "\"Almost all\" participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee's early December policy meeting.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
       "date": "2026-12-30"
     }
   ],
