@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T15:39:23.617Z",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T14:17:44.470Z",
   "curated_by": "CSO Sentinel + CRO Horizon",
   "pipeline_version": "1.0.0",
   "sources_checked": 6,
@@ -63,6 +63,20 @@
       "source": "Chainalysis",
       "url": "https://www.chainalysis.com/blog/eip-7702-account-abstraction-ethereum-eoas/",
       "date": "2026-12-21"
+    },
+    {
+      "title": "Oil surges 10% in weekend trading as U.S., Israel attack Iran",
+      "summary": "Fresh strikes on Iran have oil perps surging, equity pers and bitcoin sliding and traders bracing for a risk-off Monday.",
+      "type": "news",
+      "severity": "medium",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2027/01/02/oil-surges-10-in-weekend-trading-on-hyperliquid-as-u-s-israel-attack-iran",
+      "date": "2027-01-02"
     },
     {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
@@ -163,18 +177,18 @@
       "date": "2026-12-07"
     },
     {
-      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening.",
       "type": "news",
       "severity": "low",
       "tags": [
         "defi"
       ],
       "chain": "",
-      "loss_usd": 7300000000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2027-01-01"
+      "loss_usd": 47000,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "date": "2027-01-02"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -188,25 +202,81 @@
       "loss_usd": 0,
       "source": "CoinTelegraph",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
-      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-      "summary": "Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident.",
+      "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+      "summary": "Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously.",
       "type": "news",
       "severity": "critical",
       "tags": [
         "defi"
       ],
       "chain": "",
-      "loss_usd": 11000000,
+      "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "summary": "Security firm said Coinbase’s Christmas Day hack was December’s biggest case at about $80 million, though the company put the loss higher.",
+      "type": "news",
+      "severity": "critical",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 206000000,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "summary": "The proposed framework combines safety duties with support for AI development.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "Optimism",
+      "loss_usd": 0,
+      "source": "CoinTelegraph",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2027-01-02"
+    },
+    {
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "summary": "A lot of new faces are on the committee that once stood in the way of crypto legislation for years, including a return of the ex-chairman responsible for that period.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
       "date": "2027-01-01"
     },
     {
-      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "summary": "The president approved a 15% tariff on copper imports, and is also reportedly considering major military strikes against Iran.",
+      "title": "10 outrageous forecasts for 2027",
+      "summary": "CoinDesk’s Omkar Goldbole offers ten outrageous scenarios meant to test the consensus for this year.",
+      "type": "news",
+      "severity": "low",
+      "tags": [
+        "defi"
+      ],
+      "chain": "",
+      "loss_usd": 0,
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "summary": "Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts.",
       "type": "news",
       "severity": "low",
       "tags": [
@@ -214,79 +284,9 @@
       ],
       "chain": "Optimism",
       "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
-      "summary": "No summary available.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Crypto's center of gravity moves to New York",
-      "summary": "As retail demand wanes and Wall Street embraces tokenization, crypto firms are moving closer to their next crop of customers: financial institutions.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Optimism",
-      "loss_usd": 0,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "summary": "Zcash and DASH lead the gains, even as hawkish Fed minutes lift the dollar.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 51000,
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "Solana",
-      "loss_usd": 0,
       "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-31"
-    },
-    {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-      "type": "news",
-      "severity": "low",
-      "tags": [
-        "defi"
-      ],
-      "chain": "",
-      "loss_usd": 50000,
-      "source": "CoinTelegraph",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-31"
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "date": "2027-01-01"
     }
   ],
   "errors": [
